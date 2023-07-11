@@ -1,1 +1,1 @@
-![EB Environmental trust of the year - med](https://github.com/bflitton/EmailFooter/assets/139250096/5e620142-1e7d-453e-8c3e-baa4af884e15)
+![EB Environmental trust of the year - med](https://github.com/bflitton/EmailFooter/assets/139250096/7cc0bfc1-4d75-4fe9-901f-5006e6030fa9)
